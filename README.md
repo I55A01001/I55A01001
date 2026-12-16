@@ -1,4 +1,4 @@
-<img src="./side-a.svg" width="100%" alt="Issa · Software + Sound">
+<img src="./turntable.svg" width="100%" alt="Issa · Software + Sound">
 
 I’m **Issa**, a computer science student at EMSI Casablanca. I build software for listening to music with friends, wherever we are.
 
