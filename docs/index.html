@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Afterglow · Issa</title>
+<style>
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at top,#372859,#100d1c 67%);color:#faf8ff;min-height:100svh;margin:0;display:grid;place-items:center;font:16px Arial,sans-serif}main{width:min(90vw,420px);padding:32px 0}header,footer,section{display:flex;align-items:center;justify-content:space-between}header,footer,small{font:13px monospace;letter-spacing:1px;color:#cebcff}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+article{margin:34px auto;width:min(78vw,43vh,360px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:repeating-radial-gradient(#0000 0 3px,#cec1ff30 3px 4px),conic-gradient(#100d19,#554578,#110f1d 29%,#15111f 48%,#493973,#100d19 79%);border:2px solid #a893ed;box-shadow:0 0 58px #9268ff66;animation:spin 14s linear infinite paused}
+article div{background:linear-gradient(#c3acff 50%,#d5ff74 50%);border-radius:50%;width:40%;aspect-ratio:1;color:#191429;display:grid;place-items:center;font:700 13px monospace;letter-spacing:2px}i{width:14px;height:14px;background:#191429;border-radius:50%;border:2px solid white}
+@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){article{animation:none}}
+h1{font-size:clamp(36px,9vw,54px);letter-spacing:-2px;margin:4px 0}button{background:#d5ff74;border:none;color:#171327;cursor:pointer;width:72px;height:72px;border-radius:50%;font-size:26px}button:hover{background:#e4ffa7}input{width:100%;accent-color:#d5ff74;margin:24px 0 10px;cursor:pointer}footer{font-size:12px}small{color:#d5ff74}
+</style><main><header><a href="https://github.com/I55A01001">← ISSA</a>SOFTWARE + SOUND</header>
+<article aria-hidden="true"><div>SIDE A<i></i>84 BPM</div></article>
+<section><div><small>ORIGINAL INSTRUMENTAL</small><h1>Afterglow</h1></div><button aria-label="Play" id="play">▶</button></section>
+<input type="range" min="0" max="45.714" value="0" step=".01" aria-label="Seek"><footer><span>0:00</span>↻ LOOP &nbsp; / &nbsp; 0:46</footer></main>
+<script>
+function record(){
+const rate=32000,beat=60/84,n=Math.round(64*beat*rate),out=new Float32Array(n),tau=Math.PI*2,s=Math.sin
+let seed=345
+const rand=()=>((seed=seed*16807%2147483647)/1073741824-1)
+function note(at,key,len,level,kind){
+let f=440*2**((key-69)/12),p=Math.round(at*beat*rate),end=len*beat,old=0
+for(let j=0;j<end*rate;j++){
+const t=j/rate,x=t*tau*f,env=Math.min(1,t*180,(end-t)*12)
+let v=0
+if(kind===0)v=(s(x+.95*Math.exp(-5*t)*s(2*x))+.32*s(x*1.003)+.12*s(3*x))*Math.exp(-1.65*t)*env
+if(kind===1)v=(s(x)+.26*s(2*x)+.11*s(3*x))*Math.exp(-1.05*t)*env
+if(kind===2)v=(s(x+.45*s(3*x)*Math.exp(-6*t))+.28*s(2.003*x))*Math.exp(-2.8*t)*env
+if(kind===3)v=s(2*Math.PI*(47*t+2.1*(1-Math.exp(-43*t))))*Math.exp(-10*t)*Math.min(1,t*600)
+if(kind===4||kind===5){let w=rand();v=(w-old)*Math.exp(-(kind===4?52:23)*t);old=w;if(kind===5)v+=.75*s(187*tau*t)*Math.exp(-24*t)}
+out[(j+p)%n]+=v*level
+}}
+const chords=[[38,53,57,60,64],[36,52,55,59,62],[34,50,53,57,60],[33,49,55,58,64],[38,53,57,60,64],[41,57,60,64,67],[31,50,53,57,58],[33,49,55,57,64]]
+const lead=[[0,69],[.78,72],[1.5,76],[3.28,74],[4.52,71],[5.5,67],[7.27,64],[8.5,65],[9.28,69],[10.5,72],[11.5,69],[12.5,67],[13.25,64],[14.5,61],[15.52,64]]
+for(let b=0;b<16;b++){
+let a=b*4,c=chords[b%8]
+c.slice(1).forEach((k,i)=>{note(a+i*.028,k,3.65,.081,0);if(b%2===0)note(a+2.78+i*.015,k,.73,.043,0)})
+note(a,c[0],1.44,.225,1);note(a+1.54,c[0]+12,.42,.095,1);note(a+2.53,c[0],1.29,.165,1)
+if(b<14){
+for(let i=0;i<8;i++)note(a+i*.5+(i%2)*.045,0,.22,i%2?.023:.042,4)
+for(let k of [0,2.52,...(b%2?[3.55]:[])])note(a+k,0,.65,.49,3)
+for(let k of [1.02,3.02])note(a+k,0,.43,.115,5)
+}}
+for(let r=0;r<4;r++)lead.forEach(([t,k],i)=>{
+if(r===0&&i<7||r===3&&i>9)return
+if(r===2&&i<4)k=[76,79,81,77][i]
+if(r===3&&i===9)k=74
+for(let j=0;j<3;j++)note(r*16+t+.75*j,k,1.4,.116*(.24**j),2)
+})
+for(let i=0;i<n;i++)out[i]=.87*Math.tanh(1.35*out[i])
+return {out,rate}
+}
+const button=document.querySelector('button'),disc=document.querySelector('article'),range=document.querySelector('input'),clock=document.querySelector('span')
+let ctx,buffer,source,offset=0,start=0
+function position(){return source?(ctx.currentTime-start+offset)%buffer.duration:offset}
+function stop(){offset=position();if(source)source.stop();source=null}
+function play(){source=ctx.createBufferSource();source.buffer=buffer;source.loop=true;source.connect(ctx.destination);start=ctx.currentTime;source.start(start,offset)}
+button.onclick=async()=>{
+if(!ctx){ctx=new AudioContext()}
+await ctx.resume()
+if(!buffer){let {out,rate}=record();buffer=ctx.createBuffer(1,out.length,rate);buffer.copyToChannel(out,0)}
+if(source)stop();else play()
+button.textContent=source?'Ⅱ':'▶';button.setAttribute('aria-label',source?'Pause':'Play');disc.style.animationPlayState=source?'running':'paused'
+}
+range.oninput=()=>{let running=!!source;stop();offset=+range.value;if(running)play()}
+setInterval(()=>{let t=position();if(source)range.value=t;clock.textContent='0:'+String(Math.floor(t)).padStart(2,'0')},100)
+</script></html>
