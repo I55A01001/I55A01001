@@ -1,4 +1,6 @@
-<a href="https://open.spotify.com/playlist/37i9dQZF1DWWQRwui0ExPn"><img src="./vinyl-player.svg" width="100%" alt="Issa · Software + Sound — Play lofi beats on Spotify"></a>
+<a href="https://i55a01001.github.io/I55A01001/"><img src="./afterglow.svg" width="100%" alt="Issa · Software + Sound — Play Afterglow, an original instrumental"></a>
+
+[▶ Play **Afterglow**](https://i55a01001.github.io/I55A01001/) &nbsp; · &nbsp; Original instrumental &nbsp; / &nbsp; 84 BPM &nbsp; / &nbsp; 0:46
 
 I’m **Issa**, a computer science student at EMSI Casablanca. I build software for listening to music with friends, wherever we are.
 
