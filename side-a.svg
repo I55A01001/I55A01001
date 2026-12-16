@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<title>Issa — software and sound</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#161426"/><stop offset="1" stop-color="#463579"/></linearGradient>
+<linearGradient id="shine" x2=".85" y2=".55"><stop stop-color="#100e1d"/><stop offset=".33" stop-color="#483866"/><stop offset=".49" stop-color="#100e1d"/><stop offset=".7" stop-color="#19162c"/><stop offset=".85" stop-color="#393457"/><stop offset="1" stop-color="#110f1f"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d8cfff" opacity=".22"/></pattern>
+<clipPath id="c"><rect width="1200" height="320" rx="24"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="320" fill="url(#bg)"/>
+<rect x="470" width="730" height="320" fill="url(#dots)"/>
+<g transform="translate(956 160) rotate(-18)">
+<circle r="245" fill="url(#shine)" stroke="#b89cff" stroke-width="3"/>
+<circle r="94" fill="none" stroke="#cfbbff" opacity="0.38"/>
+<circle r="98.3" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="102.6" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="106.9" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="111.2" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="115.5" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="119.8" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="124.1" fill="none" stroke="#cfbbff" opacity="0.38"/>
+<circle r="128.4" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="132.7" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="137" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="141.3" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="145.6" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="149.9" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="154.2" fill="none" stroke="#cfbbff" opacity="0.38"/>
+<circle r="158.5" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="162.8" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="167.1" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="171.39999999999998" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="175.7" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="180" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="184.3" fill="none" stroke="#cfbbff" opacity="0.38"/>
+<circle r="188.6" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="192.89999999999998" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="197.2" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="201.5" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="205.8" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="210.1" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="214.39999999999998" fill="none" stroke="#cfbbff" opacity="0.38"/>
+<circle r="218.7" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="223" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="227.29999999999998" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="231.6" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="235.9" fill="none" stroke="#cfbbff" opacity="0.15"/>
+<circle r="86" fill="#bdacff"/><path d="M-86 0A86 86 0 0 0 86 0" fill="#d5ff74"/>
+<circle r="68" fill="none" stroke="#171427"/><text text-anchor="middle" y="-29" font-family="monospace" font-weight="bold" font-size="17" letter-spacing="3">SIDE A</text>
+<circle r="10" fill="#161426" stroke="#fff" stroke-width="3"/>
+<path d="M-19 40h38m-30 7h22" stroke="#151328" stroke-width="3"/></g>
+<g stroke="#d5ff74" stroke-width="5" stroke-linecap="round"><path d="M484 158v4"/><path d="M492 156v8"/><path d="M500 154v12"/><path d="M508 146v28"/><path d="M516 126v68"/><path d="M524 109v102"/><path d="M532 111v98"/><path d="M540 132v56"/><path d="M548 95v130"/><path d="M556 78v164"/><path d="M564 91v138"/><path d="M572 123v74"/><path d="M580 132v56"/><path d="M588 123v74"/><path d="M596 128v64"/><path d="M604 140v40"/><path d="M612 151v18"/><path d="M620 150v20"/><path d="M628 151v18"/><path d="M636 155v10"/><path d="M644 158v4"/><path d="M652 158v4"/><path d="M660 154v12"/><path d="M668 145v30"/><path d="M676 135v50"/><path d="M684 137v46"/><path d="M692 125v70"/><path d="M700 93v134"/><path d="M708 81v158"/><path d="M716 98v124"/><path d="M724 134v52"/><path d="M732 109v102"/><path d="M740 103v114"/><path d="M748 117v86"/><path d="M756 137v46"/><path d="M764 146v28"/><path d="M772 141v38"/><path d="M780 143v34"/><path d="M788 149v22"/><path d="M796 156v8"/><path d="M804 157v6"/><path d="M812 158v4"/><path d="M820 156v8"/><path d="M828 152v16"/><path d="M836 151v18"/></g>
+<g font-family="monospace" font-size="21" letter-spacing="3"><path d="M68 48v21l18-10.5Z" fill="#d5ff74"/><text x="104" y="66" fill="#d5ff74">I55A01001</text>
+<text x="68" y="274" fill="#d6caff">SOFTWARE + SOUND</text></g>
+<text x="58" y="218" font-family="Arial, sans-serif" font-weight="900" font-size="174" letter-spacing="-10" fill="#faf7ff">Issa<tspan fill="#d5ff74">.</tspan></text></g></svg>
