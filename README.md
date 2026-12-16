@@ -1,4 +1,4 @@
-<img src="./turntable.svg" width="100%" alt="Issa · Software + Sound">
+<a href="https://open.spotify.com/playlist/37i9dQZF1DWWQRwui0ExPn"><img src="./vinyl-player.svg" width="100%" alt="Issa · Software + Sound — Play lofi beats on Spotify"></a>
 
 I’m **Issa**, a computer science student at EMSI Casablanca. I build software for listening to music with friends, wherever we are.
 
